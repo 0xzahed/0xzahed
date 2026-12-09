@@ -46,8 +46,8 @@ status     : building something cool... ▮
 
 <!--PROJECTS:START-->
 <table>
-  <tr><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/codedna">codedna</a></b><br/><sub>A Living Intelligence Map of Software — Understand Your Code. See Its DNA.</sub><br/><sub>● Go · 35d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/ventox">ventox</a></b><br/><sub>⚡ Next-Gen UEFI/GPT Bootable USB Creator in Go with auto-detection for Windows 11 & Linux</sub><br/><sub>● Go · 38d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/security-guard">security-guard</a></b><br/><sub>Client-side DevTools detection and anti-inspection security SDK for web applications</sub><br/><sub>● TypeScript · 81d ago</sub></td></tr>
-  <tr><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/api-response-toolkit">api-response-toolkit</a></b><br/><sub>Standardize API responses, errors and pagination for Python, Django and DRF.</sub><br/><sub>● Python · 90d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/devtosoft">devtosoft</a></b><br/><sub>DevtoSoft - software company website (TanStack Start + Vercel)</sub><br/><sub>● TypeScript · 78d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/clinicq">clinicq</a></b><br/><sub>Clinic queue system</sub><br/><sub>● TypeScript · 61d ago</sub></td></tr>
+  <tr><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/codedna">codedna</a></b><br/><sub>A Living Intelligence Map of Software — Understand Your Code. See Its DNA.</sub><br/><sub>● Go · 36d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/ventox">ventox</a></b><br/><sub>⚡ Next-Gen UEFI/GPT Bootable USB Creator in Go with auto-detection for Windows 11 & Linux</sub><br/><sub>● Go · 39d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/security-guard">security-guard</a></b><br/><sub>Client-side DevTools detection and anti-inspection security SDK for web applications</sub><br/><sub>● TypeScript · 82d ago</sub></td></tr>
+  <tr><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/api-response-toolkit">api-response-toolkit</a></b><br/><sub>Standardize API responses, errors and pagination for Python, Django and DRF.</sub><br/><sub>● Python · 91d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/devtosoft">devtosoft</a></b><br/><sub>DevtoSoft - software company website (TanStack Start + Vercel)</sub><br/><sub>● TypeScript · 79d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/clinicq">clinicq</a></b><br/><sub>Clinic queue system</sub><br/><sub>● TypeScript · 61d ago</sub></td></tr>
 </table>
 <!--PROJECTS:END-->
 
@@ -60,10 +60,10 @@ status     : building something cool... ▮
 Python       ██████████░░░░░░░░░░  48%
 JavaScript   █████░░░░░░░░░░░░░░░  27%
 TypeScript   ██░░░░░░░░░░░░░░░░░░  10%
-HTML         █░░░░░░░░░░░░░░░░░░░   4%
+CSS          █░░░░░░░░░░░░░░░░░░░   4%
 ```
 
-| **5,028** | **45** | **105** | **9** |
+| **5,041** | **46** | **106** | **9** |
 |:-:|:-:|:-:|:-:|
 | contributions | day streak | repos | followers |
 <!--STATS:END-->
@@ -83,7 +83,7 @@ HTML         █░░░░░░░░░░░░░░░░░░░   4%
 
 <!--YEARLY:START-->
 ```text
-2026  ████████████████████████ 4,777
+2026  ████████████████████████ 4,790
 2025  █                          165
 2024  █                           56
 2023  █                           29
@@ -95,12 +95,12 @@ HTML         █░░░░░░░░░░░░░░░░░░░   4%
 
 <!--ACTIVITY:START-->
 ```text
-pr       jooydebnath/averqon                8d ago
-star     cloudflare/security-audit-skill    8d ago
+pr       jooydebnath/averqon                9d ago
+star     cloudflare/security-audit-skill    9d ago
 push     0xzahed/opencode                   11d ago
-push     0xzahed/portfolio                  12d ago
-fork     django/django                      14d ago
-pr       anomalyco/opencode                 14d ago
+push     0xzahed/portfolio                  13d ago
+fork     django/django                      15d ago
+pr       anomalyco/opencode                 15d ago
 ```
 <!--ACTIVITY:END-->
 
