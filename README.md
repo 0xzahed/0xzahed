@@ -46,8 +46,8 @@ status     : building something cool... ▮
 
 <!--PROJECTS:START-->
 <table>
-  <tr><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/codedna">codedna</a></b><br/><sub>A Living Intelligence Map of Software — Understand Your Code. See Its DNA.</sub><br/><sub>● Go · 39d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/ventox">ventox</a></b><br/><sub>⚡ Next-Gen UEFI/GPT Bootable USB Creator in Go with auto-detection for Windows 11 & Linux</sub><br/><sub>● Go · 42d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/security-guard">security-guard</a></b><br/><sub>Client-side DevTools detection and anti-inspection security SDK for web applications</sub><br/><sub>● TypeScript · 4h ago</sub></td></tr>
-  <tr><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/api-response-toolkit">api-response-toolkit</a></b><br/><sub>Standardize API responses, errors and pagination for Python, Django and DRF.</sub><br/><sub>● Python · 94d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/devtosoft">devtosoft</a></b><br/><sub>DevtoSoft - software company website (TanStack Start + Vercel)</sub><br/><sub>● TypeScript · 81d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/clinicq">clinicq</a></b><br/><sub>Clinic queue system</sub><br/><sub>● TypeScript · 64d ago</sub></td></tr>
+  <tr><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/codedna">codedna</a></b><br/><sub>A Living Intelligence Map of Software — Understand Your Code. See Its DNA.</sub><br/><sub>● Go · 39d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/ventox">ventox</a></b><br/><sub>⚡ Next-Gen UEFI/GPT Bootable USB Creator in Go with auto-detection for Windows 11 & Linux</sub><br/><sub>● Go · 43d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/security-guard">security-guard</a></b><br/><sub>Client-side DevTools detection and anti-inspection security SDK for web applications</sub><br/><sub>● TypeScript · 22h ago</sub></td></tr>
+  <tr><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/api-response-toolkit">api-response-toolkit</a></b><br/><sub>Standardize API responses, errors and pagination for Python, Django and DRF.</sub><br/><sub>● Python · 94d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/devtosoft">devtosoft</a></b><br/><sub>DevtoSoft - software company website (TanStack Start + Vercel)</sub><br/><sub>● TypeScript · 82d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/clinicq">clinicq</a></b><br/><sub>Clinic queue system</sub><br/><sub>● TypeScript · 65d ago</sub></td></tr>
 </table>
 <!--PROJECTS:END-->
 
@@ -63,7 +63,7 @@ TypeScript   ██░░░░░░░░░░░░░░░░░░  11%
 CSS          █░░░░░░░░░░░░░░░░░░░   4%
 ```
 
-| **5,084** | **49** | **109** | **8** |
+| **5,093** | **50** | **110** | **8** |
 |:-:|:-:|:-:|:-:|
 | contributions | day streak | repos | followers |
 <!--STATS:END-->
@@ -83,7 +83,7 @@ CSS          █░░░░░░░░░░░░░░░░░░░   4%
 
 <!--YEARLY:START-->
 ```text
-2026  ████████████████████████ 4,833
+2026  ████████████████████████ 4,842
 2025  █                          165
 2024  █                           56
 2023  █                           29
@@ -95,12 +95,12 @@ CSS          █░░░░░░░░░░░░░░░░░░░   4%
 
 <!--ACTIVITY:START-->
 ```text
-push     0xzahed/api-response-toolkit-js    17h ago
+push     0xzahed/security-guard             1d ago
+push     0xzahed/next-structure-doctor      22h ago
+push     0xzahed/courier-risk               22h ago
+push     0xzahed/api-response-toolkit-js    22h ago
+fork     meshery/meshery                    13h ago
 pr       anomalyco/opencode                 2d ago
-pr       jooydebnath/averqon                12d ago
-star     cloudflare/security-audit-skill    12d ago
-push     0xzahed/opencode                   14d ago
-push     0xzahed/portfolio                  16d ago
 ```
 <!--ACTIVITY:END-->
 
