@@ -63,7 +63,7 @@ TypeScript   ██░░░░░░░░░░░░░░░░░░   9%
 CSS          █░░░░░░░░░░░░░░░░░░░   4%
 ```
 
-| **5,430** | **61** | **110** | **7** |
+| **5,431** | **61** | **110** | **7** |
 |:-:|:-:|:-:|:-:|
 | contributions | day streak | repos | followers |
 <!--STATS:END-->
@@ -83,7 +83,7 @@ CSS          █░░░░░░░░░░░░░░░░░░░   4%
 
 <!--YEARLY:START-->
 ```text
-2026  ████████████████████████ 5,179
+2026  ████████████████████████ 5,180
 2025  █                          165
 2024  █                           56
 2023  █                           29
@@ -95,12 +95,12 @@ CSS          █░░░░░░░░░░░░░░░░░░░   4%
 
 <!--ACTIVITY:START-->
 ```text
-push     0xzahed/codedna                    1d ago
-push     0xzahed/devtosoft                  1d ago
-push     0xzahed/errora                     1d ago
+push     0xzahed/infrastructure-server      1d ago
+push     0xzahed/Course_Management_System   1d ago
 push     0xzahed/Bank_Management            1d ago
+push     0xzahed/geotrack-client            1d ago
+push     0xzahed/SmartBills-server          1d ago
 push     0xzahed/api-response-toolkit-js    1d ago
-push     0xzahed/boiferi-backend            1d ago
 ```
 <!--ACTIVITY:END-->
 
