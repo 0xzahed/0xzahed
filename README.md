@@ -46,8 +46,8 @@ status     : building something cool... ▮
 
 <!--PROJECTS:START-->
 <table>
-  <tr><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/codedna">codedna</a></b><br/><sub>A Living Intelligence Map of Software — Understand Your Code. See Its DNA.</sub><br/><sub>● Go · 1d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/ventox">ventox</a></b><br/><sub>⚡ Next-Gen UEFI/GPT Bootable USB Creator in Go with auto-detection for Windows 11 & Linux</sub><br/><sub>● Go · 1d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/security-guard">security-guard</a></b><br/><sub>Client-side DevTools detection and anti-inspection security SDK for web applications</sub><br/><sub>● TypeScript · 1d ago</sub></td></tr>
-  <tr><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/api-response-toolkit">api-response-toolkit</a></b><br/><sub>Standardize API responses, errors and pagination for Python, Django and DRF.</sub><br/><sub>● Python · 106d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/devtosoft">devtosoft</a></b><br/><sub>DevtoSoft - software company website (TanStack Start + Vercel)</sub><br/><sub>● TypeScript · 1d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/clinicq">clinicq</a></b><br/><sub>Clinic queue system</sub><br/><sub>● TypeScript · 1d ago</sub></td></tr>
+  <tr><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/codedna">codedna</a></b><br/><sub>A Living Intelligence Map of Software — Understand Your Code. See Its DNA.</sub><br/><sub>● Go · 2d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/ventox">ventox</a></b><br/><sub>⚡ Next-Gen UEFI/GPT Bootable USB Creator in Go with auto-detection for Windows 11 & Linux</sub><br/><sub>● Go · 2d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/security-guard">security-guard</a></b><br/><sub>Client-side DevTools detection and anti-inspection security SDK for web applications</sub><br/><sub>● TypeScript · 2d ago</sub></td></tr>
+  <tr><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/api-response-toolkit">api-response-toolkit</a></b><br/><sub>Standardize API responses, errors and pagination for Python, Django and DRF.</sub><br/><sub>● Python · 107d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/devtosoft">devtosoft</a></b><br/><sub>DevtoSoft - software company website (TanStack Start + Vercel)</sub><br/><sub>● TypeScript · 2d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/clinicq">clinicq</a></b><br/><sub>Clinic queue system</sub><br/><sub>● TypeScript · 2d ago</sub></td></tr>
 </table>
 <!--PROJECTS:END-->
 
@@ -63,7 +63,7 @@ TypeScript   ██░░░░░░░░░░░░░░░░░░   9%
 CSS          █░░░░░░░░░░░░░░░░░░░   4%
 ```
 
-| **5,432** | **61** | **110** | **7** |
+| **5,433** | **62** | **110** | **7** |
 |:-:|:-:|:-:|:-:|
 | contributions | day streak | repos | followers |
 <!--STATS:END-->
@@ -83,7 +83,7 @@ CSS          █░░░░░░░░░░░░░░░░░░░   4%
 
 <!--YEARLY:START-->
 ```text
-2026  ████████████████████████ 5,181
+2026  ████████████████████████ 5,182
 2025  █                          165
 2024  █                           56
 2023  █                           29
@@ -95,12 +95,12 @@ CSS          █░░░░░░░░░░░░░░░░░░░   4%
 
 <!--ACTIVITY:START-->
 ```text
-push     0xzahed/infrastructure-server      1d ago
-push     0xzahed/Course_Management_System   1d ago
-push     0xzahed/Bank_Management            1d ago
-push     0xzahed/geotrack-client            1d ago
-push     0xzahed/SmartBills-server          1d ago
-push     0xzahed/api-response-toolkit-js    1d ago
+push     0xzahed/infrastructure-server      2d ago
+push     0xzahed/Course_Management_System   2d ago
+push     0xzahed/Bank_Management            2d ago
+push     0xzahed/geotrack-client            2d ago
+push     0xzahed/SmartBills-server          2d ago
+push     0xzahed/api-response-toolkit-js    2d ago
 ```
 <!--ACTIVITY:END-->
 
