@@ -63,7 +63,7 @@ Python       ██░░░░░░░░░░░░░░░░░░  12%
 HTML         █░░░░░░░░░░░░░░░░░░░   7%
 ```
 
-| **6,332** | **64** | **104** | **7** |
+| **6,333** | **64** | **104** | **7** |
 |:-:|:-:|:-:|:-:|
 | contributions | day streak | repos | followers |
 <!--STATS:END-->
@@ -83,7 +83,7 @@ HTML         █░░░░░░░░░░░░░░░░░░░   7%
 
 <!--YEARLY:START-->
 ```text
-2026  ████████████████████████ 6,089
+2026  ████████████████████████ 6,090
 2025  █                          157
 2024  █                           56
 2023  █                           29
@@ -95,12 +95,12 @@ HTML         █░░░░░░░░░░░░░░░░░░░   7%
 
 <!--ACTIVITY:START-->
 ```text
+push     0xzahed/security-guard             1d ago
+push     0xzahed/next-structure-doctor      1d ago
+push     0xzahed/django-geotrack            1d ago
 push     0xzahed/Course_Management_System   1d ago
 push     0xzahed/job_finder                 1d ago
 push     0xzahed/parceltrack                1d ago
-push     0xzahed/Medi-Aid-Node-js           1d ago
-push     0xzahed/security-guard             1d ago
-push     0xzahed/InsightEdu                 1d ago
 ```
 <!--ACTIVITY:END-->
 
