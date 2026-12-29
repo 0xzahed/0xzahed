@@ -46,8 +46,8 @@ status     : building something cool... ▮
 
 <!--PROJECTS:START-->
 <table>
-  <tr><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/codedna">codedna</a></b><br/><sub>A Living Intelligence Map of Software — Understand Your Code. See Its DNA.</sub><br/><sub>● Go · 2d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/ventox">ventox</a></b><br/><sub>⚡ Next-Gen UEFI/GPT Bootable USB Creator in Go with auto-detection for Windows 11 & Linux</sub><br/><sub>● Go · 5d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/security-guard">security-guard</a></b><br/><sub>Client-side DevTools detection and anti-inspection security SDK for web applications</sub><br/><sub>● TypeScript · 2d ago</sub></td></tr>
-  <tr><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/api-response-toolkit">api-response-toolkit</a></b><br/><sub>Standardize API responses, errors and pagination for Python, Django and DRF.</sub><br/><sub>● Python · 110d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/devtosoft">devtosoft</a></b><br/><sub>DevtoSoft - software company website (TanStack Start + Vercel)</sub><br/><sub>● TypeScript · 2d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/clinicq">clinicq</a></b><br/><sub>Clinic queue system</sub><br/><sub>● TypeScript · 2d ago</sub></td></tr>
+  <tr><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/codedna">codedna</a></b><br/><sub>A Living Intelligence Map of Software — Understand Your Code. See Its DNA.</sub><br/><sub>● Go · 3d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/ventox">ventox</a></b><br/><sub>⚡ Next-Gen UEFI/GPT Bootable USB Creator in Go with auto-detection for Windows 11 & Linux</sub><br/><sub>● Go · 6d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/security-guard">security-guard</a></b><br/><sub>Client-side DevTools detection and anti-inspection security SDK for web applications</sub><br/><sub>● TypeScript · 2d ago</sub></td></tr>
+  <tr><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/api-response-toolkit">api-response-toolkit</a></b><br/><sub>Standardize API responses, errors and pagination for Python, Django and DRF.</sub><br/><sub>● Python · 111d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/devtosoft">devtosoft</a></b><br/><sub>DevtoSoft - software company website (TanStack Start + Vercel)</sub><br/><sub>● TypeScript · 2d ago</sub></td><td valign="top" width="33%"><b>▸ <a href="https://github.com/0xzahed/clinicq">clinicq</a></b><br/><sub>Clinic queue system</sub><br/><sub>● TypeScript · 3d ago</sub></td></tr>
 </table>
 <!--PROJECTS:END-->
 
@@ -63,7 +63,7 @@ Python       ██░░░░░░░░░░░░░░░░░░  12%
 HTML         █░░░░░░░░░░░░░░░░░░░   7%
 ```
 
-| **6,336** | **65** | **104** | **7** |
+| **6,339** | **66** | **104** | **7** |
 |:-:|:-:|:-:|:-:|
 | contributions | day streak | repos | followers |
 <!--STATS:END-->
@@ -83,7 +83,7 @@ HTML         █░░░░░░░░░░░░░░░░░░░   7%
 
 <!--YEARLY:START-->
 ```text
-2026  ████████████████████████ 6,093
+2026  ████████████████████████ 6,096
 2025  █                          157
 2024  █                           56
 2023  █                           29
@@ -97,10 +97,10 @@ HTML         █░░░░░░░░░░░░░░░░░░░   7%
 ```text
 push     0xzahed/security-guard             2d ago
 push     0xzahed/next-structure-doctor      2d ago
-push     0xzahed/django-geotrack            2d ago
+push     0xzahed/django-geotrack            3d ago
 push     0xzahed/Course_Management_System   2d ago
-push     0xzahed/job_finder                 2d ago
-push     0xzahed/parceltrack                2d ago
+push     0xzahed/job_finder                 3d ago
+push     0xzahed/parceltrack                3d ago
 ```
 <!--ACTIVITY:END-->
 
